@@ -319,6 +319,86 @@
       badgeClass: "work-badge-after",
       title: "부품 세정 및 송풍 건조 마무리 (스탠드 무풍)",
       caption: "검은 송풍팬과 투명 그릴을 새것처럼 세척한 뒤 에어 블로워로 물기까지 말끔히 건조해 조립합니다."
+    },
+    {
+      src: "images/work-after-01.jpg",
+      alt: "LG 휘센 스탠드 에어컨 시로코팬과 본체 완전 분해세척 완료",
+      badge: "세척 후",
+      badgeClass: "work-badge-after",
+      title: "LG 휘센 스탠드 완전 분해세척 완료",
+      caption: "바닥 방수 보양 후 전면 패널, 팬 하우징, 시로코팬 2개까지 완전히 분해해 말끔하게 세척한 모습입니다."
+    },
+    {
+      src: "images/work-after-02.jpg",
+      alt: "삼성 무풍 2구 스탠드 에어컨 패널·필터·송풍팬 완전 분해세척 완료",
+      badge: "세척 후",
+      badgeClass: "work-badge-after",
+      title: "삼성 무풍 2구 스탠드 완전 분해세척 완료",
+      caption: "전면 무풍 패널, 원형 커버, 필터 2매와 송풍팬을 모두 분리해 구석구석 깨끗하게 세척했습니다."
+    },
+    {
+      src: "images/work-after-03.jpg",
+      alt: "삼성 무풍 갤러리 3구 스탠드 에어컨 송풍팬·필터·패널 완전 분해세척 완료",
+      badge: "세척 후",
+      badgeClass: "work-badge-after",
+      title: "삼성 무풍 갤러리 3구 완전 분해세척 완료",
+      caption: "3구 송풍팬과 팬 케이스, 필터, 전면 도어까지 완전 분해 후 살균 세정 및 건조를 마친 상태입니다."
+    },
+    {
+      src: "images/work-after-04.jpg",
+      alt: "LG 휘센 듀얼 스탠드 에어컨 전면커버·팬 케이스·날개 완전 분해세척 완료",
+      badge: "세척 후",
+      badgeClass: "work-badge-after",
+      title: "LG 휘센 듀얼 스탠드 완전 분해세척 완료",
+      caption: "전면 커버와 내부 송풍 하우징, 듀얼 송풍팬 날개를 모두 분리해 묵은 먼지와 곰팡이를 제거했습니다."
+    },
+    {
+      src: "images/work-after-05.jpg",
+      alt: "위니아 2구 스탠드 에어컨 전면 그릴·필터·송풍날개 완전 분해세척 완료",
+      badge: "세척 후",
+      badgeClass: "work-badge-after",
+      title: "위니아 2구 스탠드 완전 분해세척 완료",
+      caption: "전면 그릴, 토출부 케이스, 필터 및 송풍 날개 2개를 깨끗하게 세척해 조립을 준비하는 모습입니다."
+    },
+    {
+      src: "images/work-after-06.jpg",
+      alt: "캐리어 스탠드 에어컨 송풍부·필터·송풍팬 완전 분해세척 완료",
+      badge: "세척 후",
+      badgeClass: "work-badge-after",
+      title: "캐리어 스탠드 완전 분해세척 완료",
+      caption: "전면 프레임, 송풍부 덕트, 3개 송풍 날개와 필터 2매까지 완전 분해세척을 마친 모습입니다."
+    },
+    {
+      src: "images/work-after-07.jpg",
+      alt: "LG 휘센 2구 타워형 스탠드 에어컨 전면 패널·내부 송풍부 완전 분해세척 완료",
+      badge: "세척 후",
+      badgeClass: "work-badge-after",
+      title: "LG 휘센 2구 타워 스탠드 완전 분해세척 완료",
+      caption: "타워형 전면 패널, 중앙 커버, 내부 팬 하우징과 송풍팬을 안전하게 분해해 깨끗이 세정했습니다."
+    },
+    {
+      src: "images/work-after-08.jpg",
+      alt: "삼성 무풍 3구 스탠드 에어컨 3구 팬·전면 패널·필터 완전 분해세척 완료",
+      badge: "세척 후",
+      badgeClass: "work-badge-after",
+      title: "삼성 무풍 3구 스탠드 완전 분해세척 완료",
+      caption: "3구 송풍팬·날개, 전면 프레임, 후면 필터와 커버까지 빠짐없이 분해 세척해 정리한 현장입니다."
+    },
+    {
+      src: "images/work-after-09.jpg",
+      alt: "위니아 원형 2구 스탠드 에어컨 전면 토출구·송풍부·날개 완전 분해세척 완료",
+      badge: "세척 후",
+      badgeClass: "work-badge-after",
+      title: "위니아 원형 2구 스탠드 완전 분해세척 완료",
+      caption: "원형 토출구 전면부, 송풍팬 그릴과 날개 2개를 깔끔하게 세정하고 건조를 마쳤습니다."
+    },
+    {
+      src: "images/work-after-10.jpg",
+      alt: "삼성 무풍 2구 스탠드 에어컨 원형 커버·필터·송풍팬 완전 분해세척 완료",
+      badge: "세척 후",
+      badgeClass: "work-badge-after",
+      title: "삼성 무풍 2구 스탠드 완전 분해세척 완료",
+      caption: "무풍 전면부, 원형 도어 2개, 필터와 송풍팬을 완전 분해 세척해 조립 직전 촬영한 실제 사진입니다."
     }
   ];
 

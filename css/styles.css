@@ -1973,6 +1973,95 @@ button {
   }
 }
 
+/* Additional Post-Cleaning Gallery (5x2 Desktop / 2x5 Mobile, 3:4 Native Ratio) */
+.work-after-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.work-after-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.work-after-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-card);
+  border-color: var(--line-strong);
+}
+
+.work-after-media {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background-color: var(--wash-deep);
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+}
+
+.work-after-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.34s ease;
+}
+
+.work-after-card:hover .work-after-media img,
+.work-after-media:focus-visible img {
+  transform: scale(1.04);
+}
+
+.work-after-media .work-badge-compact {
+  top: 8px;
+  left: 8px;
+  padding: 4px 9px;
+  font-size: 12px;
+}
+
+.work-zoom-icon {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: rgba(19, 41, 61, 0.78);
+  backdrop-filter: blur(4px);
+  color: var(--white);
+}
+
+.work-after-caption {
+  padding: 10px 10px 12px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+  text-align: center;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+}
+
+@media (max-width: 960px) {
+  .work-after-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .work-after-caption {
+    font-size: 14px;
+    padding: 9px 8px 11px;
+  }
+}
+
 /* ==========================================================================
    Readability Typography Scale Upgrade
    ========================================================================== */
