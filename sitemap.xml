@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://azestkingscrown.github.io/ad-2/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://azestkingscrown.github.io/ad-2/images/hero-living.jpg</image:loc>
+      <image:title>산들바람 에어컨 완전 분해세척 - 화이트 벽걸이 에어컨 거실</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://azestkingscrown.github.io/ad-2/images/cleaning-work.jpg</image:loc>
+      <image:title>산들바람 전문 기사 벽걸이 에어컨 분해 작업 현장</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://azestkingscrown.github.io/ad-2/images/work-1way-after.jpg</image:loc>
+      <image:title>천장형 원웨이 1WAY 시스템 에어컨 완전 분해세척 완료</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://azestkingscrown.github.io/ad-2/images/work-stand-after.jpg</image:loc>
+      <image:title>스탠드 무풍 에어컨 완전 분해세척 및 송풍 건조 완료</image:title>
+    </image:image>
+  </url>
+</urlset>
