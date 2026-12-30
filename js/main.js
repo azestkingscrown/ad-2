@@ -321,6 +321,70 @@
       caption: "검은 송풍팬과 투명 그릴을 새것처럼 세척한 뒤 에어 블로워로 물기까지 말끔히 건조해 조립합니다."
     },
     {
+      src: "images/work-process-01.jpg",
+      alt: "에어컨 완전 분해세척 중 실제 현장 사진 1",
+      badge: "세척 중",
+      badgeClass: "work-badge-process",
+      title: "",
+      caption: ""
+    },
+    {
+      src: "images/work-process-02.jpg",
+      alt: "에어컨 완전 분해세척 중 실제 현장 사진 2",
+      badge: "세척 중",
+      badgeClass: "work-badge-process",
+      title: "",
+      caption: ""
+    },
+    {
+      src: "images/work-process-03.jpg",
+      alt: "에어컨 완전 분해세척 중 실제 현장 사진 3",
+      badge: "세척 중",
+      badgeClass: "work-badge-process",
+      title: "",
+      caption: ""
+    },
+    {
+      src: "images/work-process-04.jpg",
+      alt: "에어컨 완전 분해세척 중 실제 현장 사진 4",
+      badge: "세척 중",
+      badgeClass: "work-badge-process",
+      title: "",
+      caption: ""
+    },
+    {
+      src: "images/work-process-05.jpg",
+      alt: "에어컨 완전 분해세척 중 실제 현장 사진 5",
+      badge: "세척 중",
+      badgeClass: "work-badge-process",
+      title: "",
+      caption: ""
+    },
+    {
+      src: "images/work-process-06.jpg",
+      alt: "에어컨 완전 분해세척 중 실제 현장 사진 6",
+      badge: "세척 중",
+      badgeClass: "work-badge-process",
+      title: "",
+      caption: ""
+    },
+    {
+      src: "images/work-process-07.jpg",
+      alt: "에어컨 완전 분해세척 중 실제 현장 사진 7",
+      badge: "세척 중",
+      badgeClass: "work-badge-process",
+      title: "",
+      caption: ""
+    },
+    {
+      src: "images/work-process-08.jpg",
+      alt: "에어컨 완전 분해세척 중 실제 현장 사진 8",
+      badge: "세척 중",
+      badgeClass: "work-badge-process",
+      title: "",
+      caption: ""
+    },
+    {
       src: "images/work-after-01.jpg",
       alt: "에어컨 완전 분해세척 완료 실제 현장 사진 1",
       badge: "세척 후",

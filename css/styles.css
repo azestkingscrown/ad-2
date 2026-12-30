@@ -1973,7 +1973,7 @@ button {
   }
 }
 
-/* Additional Post-Cleaning Gallery (4x3 Desktop / 2x6 Mobile, 3:4 Native Ratio) */
+/* Additional Fieldwork Galleries (Process 4x2 & After 4x3 Desktop / 2-col Mobile, 3:4 Native Ratio) */
 .work-after-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
