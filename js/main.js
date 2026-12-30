@@ -399,6 +399,22 @@
       badgeClass: "work-badge-after",
       title: "",
       caption: ""
+    },
+    {
+      src: "images/work-after-11.jpg",
+      alt: "에어컨 완전 분해세척 완료 실제 현장 사진 11",
+      badge: "세척 후",
+      badgeClass: "work-badge-after",
+      title: "",
+      caption: ""
+    },
+    {
+      src: "images/work-after-12.jpg",
+      alt: "에어컨 완전 분해세척 완료 실제 현장 사진 12",
+      badge: "세척 후",
+      badgeClass: "work-badge-after",
+      title: "",
+      caption: ""
     }
   ];
 

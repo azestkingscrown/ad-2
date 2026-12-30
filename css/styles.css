@@ -1973,10 +1973,10 @@ button {
   }
 }
 
-/* Additional Post-Cleaning Gallery (5x2 Desktop / 2x5 Mobile, 3:4 Native Ratio) */
+/* Additional Post-Cleaning Gallery (4x3 Desktop / 2x6 Mobile, 3:4 Native Ratio) */
 .work-after-grid {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 16px;
 }
 
